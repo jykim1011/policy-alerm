@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T11:49:21.133063+09:00",
+  "updated_at": "2026-11-30T21:46:36.413825+09:00",
   "today": "2026-11-30",
   "upcoming_days": 180,
   "momentum_days": 28,
@@ -27,6 +27,28 @@
         {
           "label": "지역성장펀드",
           "value": "2조 원"
+        }
+      ]
+    },
+    {
+      "effective_date": "2026-11-30",
+      "date_exact": true,
+      "policy_id": "금융위원회-2026-11-30-1ee90cd6",
+      "title": "증시 급변동에 대비해 증안펀드 자금이 들어가요",
+      "published_at": "2026-11-30",
+      "sectors": [
+        "증권"
+      ],
+      "directions": {
+        "증권": "혼재"
+      },
+      "impact": "높음",
+      "novelty": "확대",
+      "stage": "시행",
+      "figures": [
+        {
+          "label": "펀드 규모",
+          "value": "10조 7600억 원"
         }
       ]
     },
@@ -364,6 +386,30 @@
       ]
     },
     {
+      "sector": "증권",
+      "count": 2,
+      "high": 1,
+      "positive": 0,
+      "negative": 0,
+      "mixed": 2,
+      "policies": [
+        {
+          "policy_id": "금융위원회-2026-11-30-1ee90cd6",
+          "title": "증시 급변동에 대비해 증안펀드 자금이 들어가요",
+          "published_at": "2026-11-30",
+          "impact": "높음",
+          "direction": "혼재"
+        },
+        {
+          "policy_id": "재정경제부-2026-11-06-5b438917",
+          "title": "증권사 담보비율 3개월 면제, 9일부터 적용돼요",
+          "published_at": "2026-11-06",
+          "impact": "보통",
+          "direction": "혼재"
+        }
+      ]
+    },
+    {
       "sector": "반도체",
       "count": 1,
       "high": 1,
@@ -394,23 +440,6 @@
           "published_at": "2026-11-02",
           "impact": "보통",
           "direction": "부정"
-        }
-      ]
-    },
-    {
-      "sector": "증권",
-      "count": 1,
-      "high": 0,
-      "positive": 0,
-      "negative": 0,
-      "mixed": 1,
-      "policies": [
-        {
-          "policy_id": "재정경제부-2026-11-06-5b438917",
-          "title": "증권사 담보비율 3개월 면제, 9일부터 적용돼요",
-          "published_at": "2026-11-06",
-          "impact": "보통",
-          "direction": "혼재"
         }
       ]
     }
