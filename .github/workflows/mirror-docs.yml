@@ -1,0 +1,36 @@
+name: Mirror docs from ttc-studio
+
+# 저장소가 ttc-studio/policy-alerm 으로 옮겨졌다. 데이터 수집·알림은 새 저장소에서만 돈다.
+# 이 저장소는 아직 업데이트하지 않은 앱(이 주소의 GitHub Pages를 읽는 버전)을 위해
+# 새 저장소의 docs/ 를 30분마다 그대로 복사해 Pages 로 내보내기만 한다. 알림은 보내지 않는다.
+on:
+  schedule:
+    - cron: '20,50 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: mirror-docs
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Copy docs from new repo
+        run: |
+          git fetch --depth=1 https://github.com/ttc-studio/policy-alerm.git master
+          rm -rf docs
+          git checkout FETCH_HEAD -- docs
+          git add -A docs
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: mirror docs from ttc-studio/policy-alerm [skip ci]"
+          git push
