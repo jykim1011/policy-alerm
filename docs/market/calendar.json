@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T21:38:39.732008+09:00",
-  "today": "2026-12-01",
+  "updated_at": "2026-12-02T20:11:05.345742+09:00",
+  "today": "2026-12-02",
   "upcoming_days": 180,
   "momentum_days": 28,
   "upcoming": [
@@ -294,9 +294,9 @@
   "momentum": [
     {
       "sector": "건설",
-      "count": 5,
+      "count": 4,
       "high": 0,
-      "positive": 4,
+      "positive": 3,
       "negative": 0,
       "mixed": 1,
       "policies": [
@@ -327,13 +327,6 @@
           "published_at": "2026-11-04",
           "impact": "보통",
           "direction": "혼재"
-        },
-        {
-          "policy_id": "국토교통부-2026-11-03-d54d7807",
-          "title": "다세대·다가구주택, 더 크고 높게 지을 수 있어요",
-          "published_at": "2026-11-03",
-          "impact": "보통",
-          "direction": "긍정"
         }
       ]
     },
