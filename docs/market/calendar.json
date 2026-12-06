@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T22:30:28.475025+09:00",
-  "today": "2026-12-06",
+  "updated_at": "2026-12-07T06:16:32.628040+09:00",
+  "today": "2026-12-07",
   "upcoming_days": 180,
   "momentum_days": 28,
   "upcoming": [
@@ -39,32 +39,6 @@
     {
       "effective_date": "2026-12",
       "date_exact": false,
-      "policy_id": "정책브리핑-2026-10-16-3dd13db8",
-      "title": "수도권 주택 착공 늘고, 정보도 투명해져요",
-      "published_at": "2026-10-16",
-      "sectors": [
-        "건설"
-      ],
-      "directions": {
-        "건설": "긍정"
-      },
-      "impact": "보통",
-      "novelty": "확대",
-      "stage": "검토·계획",
-      "figures": [
-        {
-          "label": "착공",
-          "value": "21만 8000~23만 5000호 이상"
-        },
-        {
-          "label": "공공주택",
-          "value": "총 10만 호"
-        }
-      ]
-    },
-    {
-      "effective_date": "2026-12",
-      "date_exact": false,
       "policy_id": "국토교통부-2026-11-04-195f7986",
       "title": "분양가 25%만 내고 입주하는 지분적립형 주택 나와요",
       "published_at": "2026-11-04",
@@ -85,6 +59,32 @@
         {
           "label": "분양가",
           "value": "25%"
+        }
+      ]
+    },
+    {
+      "effective_date": "2026-12",
+      "date_exact": false,
+      "policy_id": "정책브리핑-2026-10-16-3dd13db8",
+      "title": "수도권 주택 착공 늘고, 정보도 투명해져요",
+      "published_at": "2026-10-16",
+      "sectors": [
+        "건설"
+      ],
+      "directions": {
+        "건설": "긍정"
+      },
+      "impact": "보통",
+      "novelty": "확대",
+      "stage": "검토·계획",
+      "figures": [
+        {
+          "label": "착공",
+          "value": "21만 8000~23만 5000호 이상"
+        },
+        {
+          "label": "공공주택",
+          "value": "총 10만 호"
         }
       ]
     },
@@ -145,32 +145,70 @@
       ]
     },
     {
-      "effective_date": "2027-01",
-      "date_exact": false,
-      "policy_id": "정책브리핑-2026-09-17-5f82dc13",
-      "title": "2027년 예산, 결혼부터 출산까지 다양하게 지원해요",
-      "published_at": "2026-09-17",
+      "effective_date": "2027-01-01",
+      "date_exact": true,
+      "policy_id": "국토교통부-2026-08-20-af3e4509",
+      "title": "낡은 건물 리모델링, 임대주택법 바뀌어요",
+      "published_at": "2026-08-20",
       "sectors": [
-        "2차전지",
-        "자동차",
-        "인터넷·플랫폼"
+        "건설"
       ],
       "directions": {
-        "2차전지": "긍정",
-        "자동차": "긍정",
-        "인터넷·플랫폼": "긍정"
+        "건설": "긍정"
+      },
+      "impact": "보통",
+      "novelty": "신규",
+      "stage": "의결·통과"
+    },
+    {
+      "effective_date": "2027-01",
+      "date_exact": false,
+      "policy_id": "금융위원회-2026-10-23-f753044a",
+      "title": "금융회사 부동산 대출 규제 강화, 렌탈 쉬워져요",
+      "published_at": "2026-10-23",
+      "sectors": [
+        "건설"
+      ],
+      "directions": {
+        "건설": "부정"
+      },
+      "impact": "보통",
+      "novelty": "신규",
+      "stage": "발표",
+      "figures": [
+        {
+          "label": "대출한도",
+          "value": "30%"
+        },
+        {
+          "label": "합산한도",
+          "value": "50%"
+        }
+      ]
+    },
+    {
+      "effective_date": "2027-01",
+      "date_exact": false,
+      "policy_id": "농림축산식품부-2026-09-06-023a4ff7",
+      "title": "농촌정비사업, 신청 기준 더 쉬워져요",
+      "published_at": "2026-09-06",
+      "sectors": [
+        "건설"
+      ],
+      "directions": {
+        "건설": "긍정"
       },
       "impact": "보통",
       "novelty": "확대",
       "stage": "발표",
       "figures": [
         {
-          "label": "보조대수",
-          "value": "43만 대"
+          "label": "지원금",
+          "value": "5년 평균 100억 원"
         },
         {
-          "label": "보조단가",
-          "value": "300만 원"
+          "label": "최대 지원",
+          "value": "150억 원"
         }
       ]
     },
@@ -223,70 +261,32 @@
       ]
     },
     {
-      "effective_date": "2027-01-01",
-      "date_exact": true,
-      "policy_id": "국토교통부-2026-08-20-af3e4509",
-      "title": "낡은 건물 리모델링, 임대주택법 바뀌어요",
-      "published_at": "2026-08-20",
-      "sectors": [
-        "건설"
-      ],
-      "directions": {
-        "건설": "긍정"
-      },
-      "impact": "보통",
-      "novelty": "신규",
-      "stage": "의결·통과"
-    },
-    {
       "effective_date": "2027-01",
       "date_exact": false,
-      "policy_id": "농림축산식품부-2026-09-06-023a4ff7",
-      "title": "농촌정비사업, 신청 기준 더 쉬워져요",
-      "published_at": "2026-09-06",
+      "policy_id": "정책브리핑-2026-09-17-5f82dc13",
+      "title": "2027년 예산, 결혼부터 출산까지 다양하게 지원해요",
+      "published_at": "2026-09-17",
       "sectors": [
-        "건설"
+        "2차전지",
+        "자동차",
+        "인터넷·플랫폼"
       ],
       "directions": {
-        "건설": "긍정"
+        "2차전지": "긍정",
+        "자동차": "긍정",
+        "인터넷·플랫폼": "긍정"
       },
       "impact": "보통",
       "novelty": "확대",
       "stage": "발표",
       "figures": [
         {
-          "label": "지원금",
-          "value": "5년 평균 100억 원"
+          "label": "보조대수",
+          "value": "43만 대"
         },
         {
-          "label": "최대 지원",
-          "value": "150억 원"
-        }
-      ]
-    },
-    {
-      "effective_date": "2027-01",
-      "date_exact": false,
-      "policy_id": "금융위원회-2026-10-23-f753044a",
-      "title": "금융회사 부동산 대출 규제 강화, 렌탈 쉬워져요",
-      "published_at": "2026-10-23",
-      "sectors": [
-        "건설"
-      ],
-      "directions": {
-        "건설": "부정"
-      },
-      "impact": "보통",
-      "novelty": "신규",
-      "stage": "발표",
-      "figures": [
-        {
-          "label": "대출한도",
-          "value": "30%"
-        },
-        {
-          "label": "합산한도",
-          "value": "50%"
+          "label": "보조단가",
+          "value": "300만 원"
         }
       ]
     },
