@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T12:13:32.720920+09:00",
-  "today": "2026-12-10",
+  "updated_at": "2026-12-11T04:57:16.776913+09:00",
+  "today": "2026-12-11",
   "upcoming_days": 180,
   "momentum_days": 28,
   "upcoming": [
@@ -111,6 +111,28 @@
         {
           "label": "분양가",
           "value": "25%"
+        }
+      ]
+    },
+    {
+      "effective_date": "2026-12-11",
+      "date_exact": true,
+      "policy_id": "정책브리핑-2026-12-10-9a263bc2",
+      "title": "민간 주택공급 현장, 인허가·금융 한곳에서 도와요",
+      "published_at": "2026-12-10",
+      "sectors": [
+        "건설"
+      ],
+      "directions": {
+        "건설": "긍정"
+      },
+      "impact": "보통",
+      "novelty": "확대",
+      "stage": "발표",
+      "figures": [
+        {
+          "label": "권역",
+          "value": "8개"
         }
       ]
     },
@@ -360,6 +382,13 @@
           "direction": "긍정"
         },
         {
+          "policy_id": "정책브리핑-2026-12-10-9a263bc2",
+          "title": "민간 주택공급 현장, 인허가·금융 한곳에서 도와요",
+          "published_at": "2026-12-10",
+          "impact": "보통",
+          "direction": "긍정"
+        },
+        {
           "policy_id": "청와대-2026-12-09-4d3f8327",
           "title": "영등포 쪽방촌, 공공주택으로 이주가 이어져요",
           "published_at": "2026-12-09",
@@ -377,13 +406,6 @@
           "policy_id": "국토교통부-2026-11-17-a56b2a65",
           "title": "리모델링 동의율이 75%에서 70%로 낮아져요",
           "published_at": "2026-11-17",
-          "impact": "보통",
-          "direction": "긍정"
-        },
-        {
-          "policy_id": "국토교통부-2026-11-12-fab86313",
-          "title": "공공재개발 수수료, 3%에서 1%로 낮아져요",
-          "published_at": "2026-11-12",
           "impact": "보통",
           "direction": "긍정"
         }
