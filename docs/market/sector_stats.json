@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:41:57.353005+09:00",
+  "updated_at": "2026-12-11T19:37:08.643272+09:00",
   "horizon_days": 5,
   "min_samples": 3,
   "sectors": {
@@ -287,14 +287,14 @@
       "avg_d5": 0.0144,
       "avg_x5": 0.0017,
       "up_ratio_d5": 0.22,
-      "avg_d20": 0.0878,
+      "avg_d20": 0.0694,
       "by_direction": {
         "긍정": {
           "count": 9,
           "avg_d5": 0.0144,
           "avg_x5": 0.0017,
           "up_ratio_d5": 0.22,
-          "avg_d20": 0.0878
+          "avg_d20": 0.0694
         }
       },
       "recent": [
