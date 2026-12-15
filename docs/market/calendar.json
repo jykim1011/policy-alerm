@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T22:34:26.400807+09:00",
-  "today": "2026-12-14",
+  "updated_at": "2026-12-15T19:38:20.771009+09:00",
+  "today": "2026-12-15",
   "upcoming_days": 180,
   "momentum_days": 28,
   "upcoming": [
@@ -346,9 +346,9 @@
   "momentum": [
     {
       "sector": "건설",
-      "count": 6,
+      "count": 7,
       "high": 1,
-      "positive": 6,
+      "positive": 7,
       "negative": 0,
       "mixed": 0,
       "policies": [
@@ -357,6 +357,13 @@
           "title": "2027년 공공임대 21만 8천호, 청년 월세 20만원 지원",
           "published_at": "2026-12-03",
           "impact": "높음",
+          "direction": "긍정"
+        },
+        {
+          "policy_id": "국토교통부-2026-12-15-346ac26a",
+          "title": "소형주택 3분의 2 이상 공급 땐 공원·녹지 기준 3㎡→2㎡로 완화",
+          "published_at": "2026-12-15",
+          "impact": "보통",
           "direction": "긍정"
         },
         {
