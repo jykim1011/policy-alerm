@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:05:26.185134+09:00",
+  "updated_at": "2026-12-17T07:57:17.927318+09:00",
   "today": "2026-12-17",
   "upcoming_days": 180,
   "momentum_days": 28,
@@ -39,32 +39,6 @@
     {
       "effective_date": "2026-12",
       "date_exact": false,
-      "policy_id": "정책브리핑-2026-10-16-3dd13db8",
-      "title": "수도권 주택 착공 늘고, 정보도 투명해져요",
-      "published_at": "2026-10-16",
-      "sectors": [
-        "건설"
-      ],
-      "directions": {
-        "건설": "긍정"
-      },
-      "impact": "보통",
-      "novelty": "확대",
-      "stage": "검토·계획",
-      "figures": [
-        {
-          "label": "착공",
-          "value": "21만 8000~23만 5000호 이상"
-        },
-        {
-          "label": "공공주택",
-          "value": "총 10만 호"
-        }
-      ]
-    },
-    {
-      "effective_date": "2026-12",
-      "date_exact": false,
       "policy_id": "청와대-2026-12-09-4d3f8327",
       "title": "영등포 쪽방촌, 공공주택으로 이주가 이어져요",
       "published_at": "2026-12-09",
@@ -85,6 +59,32 @@
         {
           "label": "착공 계획",
           "value": "4396호"
+        }
+      ]
+    },
+    {
+      "effective_date": "2026-12",
+      "date_exact": false,
+      "policy_id": "정책브리핑-2026-10-16-3dd13db8",
+      "title": "수도권 주택 착공 늘고, 정보도 투명해져요",
+      "published_at": "2026-10-16",
+      "sectors": [
+        "건설"
+      ],
+      "directions": {
+        "건설": "긍정"
+      },
+      "impact": "보통",
+      "novelty": "확대",
+      "stage": "검토·계획",
+      "figures": [
+        {
+          "label": "착공",
+          "value": "21만 8000~23만 5000호 이상"
+        },
+        {
+          "label": "공공주택",
+          "value": "총 10만 호"
         }
       ]
     },
@@ -171,24 +171,32 @@
       ]
     },
     {
-      "effective_date": "2027-01-01",
-      "date_exact": true,
-      "policy_id": "국토교통부-2026-11-17-a56b2a65",
-      "title": "리모델링 동의율이 75%에서 70%로 낮아져요",
-      "published_at": "2026-11-17",
+      "effective_date": "2027-01",
+      "date_exact": false,
+      "policy_id": "정책브리핑-2026-09-17-5f82dc13",
+      "title": "2027년 예산, 결혼부터 출산까지 다양하게 지원해요",
+      "published_at": "2026-09-17",
       "sectors": [
-        "건설"
+        "2차전지",
+        "자동차",
+        "인터넷·플랫폼"
       ],
       "directions": {
-        "건설": "긍정"
+        "2차전지": "긍정",
+        "자동차": "긍정",
+        "인터넷·플랫폼": "긍정"
       },
       "impact": "보통",
       "novelty": "확대",
-      "stage": "의결·통과",
+      "stage": "발표",
       "figures": [
         {
-          "label": "동의율",
-          "value": "75%→70%"
+          "label": "보조대수",
+          "value": "43만 대"
+        },
+        {
+          "label": "보조단가",
+          "value": "300만 원"
         }
       ]
     },
@@ -219,11 +227,11 @@
       ]
     },
     {
-      "effective_date": "2027-01",
-      "date_exact": false,
-      "policy_id": "농림축산식품부-2026-09-06-023a4ff7",
-      "title": "농촌정비사업, 신청 기준 더 쉬워져요",
-      "published_at": "2026-09-06",
+      "effective_date": "2027-01-01",
+      "date_exact": true,
+      "policy_id": "국토교통부-2026-11-17-a56b2a65",
+      "title": "리모델링 동의율이 75%에서 70%로 낮아져요",
+      "published_at": "2026-11-17",
       "sectors": [
         "건설"
       ],
@@ -232,15 +240,11 @@
       },
       "impact": "보통",
       "novelty": "확대",
-      "stage": "발표",
+      "stage": "의결·통과",
       "figures": [
         {
-          "label": "지원금",
-          "value": "5년 평균 100억 원"
-        },
-        {
-          "label": "최대 지원",
-          "value": "150억 원"
+          "label": "동의율",
+          "value": "75%→70%"
         }
       ]
     },
@@ -263,30 +267,26 @@
     {
       "effective_date": "2027-01",
       "date_exact": false,
-      "policy_id": "정책브리핑-2026-09-17-5f82dc13",
-      "title": "2027년 예산, 결혼부터 출산까지 다양하게 지원해요",
-      "published_at": "2026-09-17",
+      "policy_id": "농림축산식품부-2026-09-06-023a4ff7",
+      "title": "농촌정비사업, 신청 기준 더 쉬워져요",
+      "published_at": "2026-09-06",
       "sectors": [
-        "2차전지",
-        "자동차",
-        "인터넷·플랫폼"
+        "건설"
       ],
       "directions": {
-        "2차전지": "긍정",
-        "자동차": "긍정",
-        "인터넷·플랫폼": "긍정"
+        "건설": "긍정"
       },
       "impact": "보통",
       "novelty": "확대",
       "stage": "발표",
       "figures": [
         {
-          "label": "보조대수",
-          "value": "43만 대"
+          "label": "지원금",
+          "value": "5년 평균 100억 원"
         },
         {
-          "label": "보조단가",
-          "value": "300만 원"
+          "label": "최대 지원",
+          "value": "150억 원"
         }
       ]
     },
