@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T19:38:20.771009+09:00",
-  "today": "2026-12-15",
+  "updated_at": "2026-12-16T14:08:04.141646+09:00",
+  "today": "2026-12-16",
   "upcoming_days": 180,
   "momentum_days": 28,
   "upcoming": [
@@ -346,9 +346,9 @@
   "momentum": [
     {
       "sector": "건설",
-      "count": 7,
+      "count": 6,
       "high": 1,
-      "positive": 7,
+      "positive": 6,
       "negative": 0,
       "mixed": 0,
       "policies": [
@@ -391,13 +391,6 @@
           "policy_id": "국토교통부-2026-11-26-92ef87e2",
           "title": "내년 수도권 공공주택 5만 6천 호 모집해요",
           "published_at": "2026-11-26",
-          "impact": "보통",
-          "direction": "긍정"
-        },
-        {
-          "policy_id": "국토교통부-2026-11-17-a56b2a65",
-          "title": "리모델링 동의율이 75%에서 70%로 낮아져요",
-          "published_at": "2026-11-17",
           "impact": "보통",
           "direction": "긍정"
         }
