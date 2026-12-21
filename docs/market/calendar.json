@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:53:25.764188+09:00",
+  "updated_at": "2026-12-21T18:28:43.137943+09:00",
   "today": "2026-12-21",
   "upcoming_days": 180,
   "momentum_days": 28,
@@ -368,9 +368,9 @@
   "momentum": [
     {
       "sector": "건설",
-      "count": 7,
+      "count": 8,
       "high": 2,
-      "positive": 7,
+      "positive": 8,
       "negative": 0,
       "mixed": 0,
       "policies": [
@@ -386,6 +386,13 @@
           "title": "2027년 공공임대 21만 8천호, 청년 월세 20만원 지원",
           "published_at": "2026-12-03",
           "impact": "높음",
+          "direction": "긍정"
+        },
+        {
+          "policy_id": "국토교통부-2026-12-21-7e562a3d",
+          "title": "1기 신도시 정비구역 지정 물량이 크게 늘어요",
+          "published_at": "2026-12-21",
+          "impact": "보통",
           "direction": "긍정"
         },
         {
