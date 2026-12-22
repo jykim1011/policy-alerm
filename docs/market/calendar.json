@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:38:38.468455+09:00",
+  "updated_at": "2026-12-22T17:43:23.704633+09:00",
   "today": "2026-12-22",
   "upcoming_days": 180,
   "momentum_days": 28,
@@ -221,6 +221,32 @@
     {
       "effective_date": "2027-01",
       "date_exact": false,
+      "policy_id": "정책브리핑-2026-12-22-88ace3d6",
+      "title": "내년 소득·금융·주거 지원 50조 원 투입돼요",
+      "published_at": "2026-12-22",
+      "sectors": [
+        "건설"
+      ],
+      "directions": {
+        "건설": "긍정"
+      },
+      "impact": "보통",
+      "novelty": "확대",
+      "stage": "발표",
+      "figures": [
+        {
+          "label": "예산",
+          "value": "30조 5000억 원"
+        },
+        {
+          "label": "공급",
+          "value": "21만 8000호"
+        }
+      ]
+    },
+    {
+      "effective_date": "2027-01",
+      "date_exact": false,
       "policy_id": "금융위원회-2026-10-23-f753044a",
       "title": "금융회사 부동산 대출 규제 강화, 렌탈 쉬워져요",
       "published_at": "2026-10-23",
@@ -368,9 +394,9 @@
   "momentum": [
     {
       "sector": "건설",
-      "count": 8,
+      "count": 9,
       "high": 2,
-      "positive": 8,
+      "positive": 9,
       "negative": 0,
       "mixed": 0,
       "policies": [
@@ -386,6 +412,13 @@
           "title": "2027년 공공임대 21만 8천호, 청년 월세 20만원 지원",
           "published_at": "2026-12-03",
           "impact": "높음",
+          "direction": "긍정"
+        },
+        {
+          "policy_id": "정책브리핑-2026-12-22-88ace3d6",
+          "title": "내년 소득·금융·주거 지원 50조 원 투입돼요",
+          "published_at": "2026-12-22",
+          "impact": "보통",
           "direction": "긍정"
         },
         {
