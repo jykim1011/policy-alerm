@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T17:45:26.372633+09:00",
-  "today": "2026-12-24",
+  "updated_at": "2026-12-25T01:35:38.232753+09:00",
+  "today": "2026-12-25",
   "upcoming_days": 180,
   "momentum_days": 28,
   "upcoming": [
@@ -394,9 +394,9 @@
   "momentum": [
     {
       "sector": "건설",
-      "count": 9,
+      "count": 8,
       "high": 2,
-      "positive": 9,
+      "positive": 8,
       "negative": 0,
       "mixed": 0,
       "policies": [
@@ -453,13 +453,6 @@
           "policy_id": "청와대-2026-12-09-4d3f8327",
           "title": "영등포 쪽방촌, 공공주택으로 이주가 이어져요",
           "published_at": "2026-12-09",
-          "impact": "보통",
-          "direction": "긍정"
-        },
-        {
-          "policy_id": "국토교통부-2026-11-26-92ef87e2",
-          "title": "내년 수도권 공공주택 5만 6천 호 모집해요",
-          "published_at": "2026-11-26",
           "impact": "보통",
           "direction": "긍정"
         }
