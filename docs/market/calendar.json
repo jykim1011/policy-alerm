@@ -1,119 +1,9 @@
 {
-  "updated_at": "2026-12-31T16:00:00.510827+09:00",
-  "today": "2026-12-31",
+  "updated_at": "2027-01-01T01:59:53.625314+09:00",
+  "today": "2027-01-01",
   "upcoming_days": 180,
   "momentum_days": 28,
   "upcoming": [
-    {
-      "effective_date": "2026-12",
-      "date_exact": false,
-      "policy_id": "금융위원회-2026-07-03-ea620ac0",
-      "title": "부동산 PF 규제 완화, 연말까지 연장돼요",
-      "published_at": "2026-07-03",
-      "sectors": [
-        "건설",
-        "은행"
-      ],
-      "directions": {
-        "건설": "긍정",
-        "은행": "혼재"
-      },
-      "impact": "보통",
-      "novelty": "연장",
-      "stage": "발표",
-      "figures": [
-        {
-          "label": "PF 익스포저",
-          "value": "169.8조원"
-        },
-        {
-          "label": "연체율",
-          "value": "4.65%"
-        },
-        {
-          "label": "부실 우려 대출",
-          "value": "16.4조원"
-        }
-      ]
-    },
-    {
-      "effective_date": "2026-12",
-      "date_exact": false,
-      "policy_id": "정책브리핑-2026-10-16-3dd13db8",
-      "title": "수도권 주택 착공 늘고, 정보도 투명해져요",
-      "published_at": "2026-10-16",
-      "sectors": [
-        "건설"
-      ],
-      "directions": {
-        "건설": "긍정"
-      },
-      "impact": "보통",
-      "novelty": "확대",
-      "stage": "검토·계획",
-      "figures": [
-        {
-          "label": "착공",
-          "value": "21만 8000~23만 5000호 이상"
-        },
-        {
-          "label": "공공주택",
-          "value": "총 10만 호"
-        }
-      ]
-    },
-    {
-      "effective_date": "2026-12",
-      "date_exact": false,
-      "policy_id": "청와대-2026-12-09-4d3f8327",
-      "title": "영등포 쪽방촌, 공공주택으로 이주가 이어져요",
-      "published_at": "2026-12-09",
-      "sectors": [
-        "건설"
-      ],
-      "directions": {
-        "건설": "긍정"
-      },
-      "impact": "보통",
-      "novelty": "확대",
-      "stage": "시행",
-      "figures": [
-        {
-          "label": "공급",
-          "value": "846호"
-        },
-        {
-          "label": "착공 계획",
-          "value": "4396호"
-        }
-      ]
-    },
-    {
-      "effective_date": "2026-12",
-      "date_exact": false,
-      "policy_id": "국토교통부-2026-11-04-195f7986",
-      "title": "분양가 25%만 내고 입주하는 지분적립형 주택 나와요",
-      "published_at": "2026-11-04",
-      "sectors": [
-        "건설"
-      ],
-      "directions": {
-        "건설": "혼재"
-      },
-      "impact": "보통",
-      "novelty": "신규",
-      "stage": "발표",
-      "figures": [
-        {
-          "label": "공급",
-          "value": "284세대"
-        },
-        {
-          "label": "분양가",
-          "value": "25%"
-        }
-      ]
-    },
     {
       "effective_date": "2027-01",
       "date_exact": false,
@@ -394,9 +284,9 @@
   "momentum": [
     {
       "sector": "건설",
-      "count": 8,
-      "high": 2,
-      "positive": 8,
+      "count": 7,
+      "high": 1,
+      "positive": 7,
       "negative": 0,
       "mixed": 0,
       "policies": [
@@ -404,13 +294,6 @@
           "policy_id": "국토교통부-2026-12-17-0b4f840e",
           "title": "수도권 집 임대하고 이사가도 주택연금 받아요",
           "published_at": "2026-12-17",
-          "impact": "높음",
-          "direction": "긍정"
-        },
-        {
-          "policy_id": "국토교통부-2026-12-03-39713f45",
-          "title": "2027년 공공임대 21만 8천호, 청년 월세 20만원 지원",
-          "published_at": "2026-12-03",
           "impact": "높음",
           "direction": "긍정"
         },
