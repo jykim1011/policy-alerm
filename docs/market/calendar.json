@@ -1,57 +1,9 @@
 {
-  "updated_at": "2027-01-01T06:28:38.226691+09:00",
+  "updated_at": "2027-01-01T10:59:53.871990+09:00",
   "today": "2027-01-01",
   "upcoming_days": 180,
   "momentum_days": 28,
   "upcoming": [
-    {
-      "effective_date": "2027-01",
-      "date_exact": false,
-      "policy_id": "국토교통부-2026-12-03-39713f45",
-      "title": "2027년 공공임대 21만 8천호, 청년 월세 20만원 지원",
-      "published_at": "2026-12-03",
-      "sectors": [
-        "건설"
-      ],
-      "directions": {
-        "건설": "긍정"
-      },
-      "impact": "높음",
-      "novelty": "확대",
-      "stage": "시행",
-      "figures": [
-        {
-          "label": "예산",
-          "value": "69조 4000억 원"
-        },
-        {
-          "label": "공급",
-          "value": "21만 8000호"
-        }
-      ]
-    },
-    {
-      "effective_date": "2027-01",
-      "date_exact": false,
-      "policy_id": "국토교통부-2026-12-17-0b4f840e",
-      "title": "수도권 집 임대하고 이사가도 주택연금 받아요",
-      "published_at": "2026-12-17",
-      "sectors": [
-        "건설"
-      ],
-      "directions": {
-        "건설": "긍정"
-      },
-      "impact": "높음",
-      "novelty": "신규",
-      "stage": "발표",
-      "figures": [
-        {
-          "label": "펀드 규모",
-          "value": "2000억~1조 원"
-        }
-      ]
-    },
     {
       "effective_date": "2027-01",
       "date_exact": false,
@@ -83,50 +35,50 @@
       ]
     },
     {
-      "effective_date": "2027-01-01",
-      "date_exact": true,
-      "policy_id": "국토교통부-2026-11-17-a56b2a65",
-      "title": "리모델링 동의율이 75%에서 70%로 낮아져요",
-      "published_at": "2026-11-17",
+      "effective_date": "2027-01",
+      "date_exact": false,
+      "policy_id": "국토교통부-2026-12-17-0b4f840e",
+      "title": "수도권 집 임대하고 이사가도 주택연금 받아요",
+      "published_at": "2026-12-17",
       "sectors": [
         "건설"
       ],
       "directions": {
         "건설": "긍정"
       },
-      "impact": "보통",
-      "novelty": "확대",
-      "stage": "의결·통과",
-      "figures": [
-        {
-          "label": "동의율",
-          "value": "75%→70%"
-        }
-      ]
-    },
-    {
-      "effective_date": "2027-01-01",
-      "date_exact": true,
-      "policy_id": "국토교통부-2026-08-12-0440678d",
-      "title": "청년 월세 공제 한도 1,200만원으로 늘려요",
-      "published_at": "2026-08-12",
-      "sectors": [
-        "자동차"
-      ],
-      "directions": {
-        "자동차": "긍정"
-      },
-      "impact": "보통",
+      "impact": "높음",
       "novelty": "신규",
       "stage": "발표",
       "figures": [
         {
-          "label": "한도",
-          "value": "1,000만원→1,200만원"
+          "label": "펀드 규모",
+          "value": "2000억~1조 원"
+        }
+      ]
+    },
+    {
+      "effective_date": "2027-01",
+      "date_exact": false,
+      "policy_id": "국토교통부-2026-12-03-39713f45",
+      "title": "2027년 공공임대 21만 8천호, 청년 월세 20만원 지원",
+      "published_at": "2026-12-03",
+      "sectors": [
+        "건설"
+      ],
+      "directions": {
+        "건설": "긍정"
+      },
+      "impact": "높음",
+      "novelty": "확대",
+      "stage": "시행",
+      "figures": [
+        {
+          "label": "예산",
+          "value": "69조 4000억 원"
         },
         {
-          "label": "공제율",
-          "value": "17%"
+          "label": "공급",
+          "value": "21만 8000호"
         }
       ]
     },
@@ -153,6 +105,62 @@
         {
           "label": "최대 지원",
           "value": "150억 원"
+        }
+      ]
+    },
+    {
+      "effective_date": "2027-01",
+      "date_exact": false,
+      "policy_id": "정책브리핑-2026-09-17-5f82dc13",
+      "title": "2027년 예산, 결혼부터 출산까지 다양하게 지원해요",
+      "published_at": "2026-09-17",
+      "sectors": [
+        "2차전지",
+        "자동차",
+        "인터넷·플랫폼"
+      ],
+      "directions": {
+        "2차전지": "긍정",
+        "자동차": "긍정",
+        "인터넷·플랫폼": "긍정"
+      },
+      "impact": "보통",
+      "novelty": "확대",
+      "stage": "발표",
+      "figures": [
+        {
+          "label": "보조대수",
+          "value": "43만 대"
+        },
+        {
+          "label": "보조단가",
+          "value": "300만 원"
+        }
+      ]
+    },
+    {
+      "effective_date": "2027-01-01",
+      "date_exact": true,
+      "policy_id": "국토교통부-2026-08-12-0440678d",
+      "title": "청년 월세 공제 한도 1,200만원으로 늘려요",
+      "published_at": "2026-08-12",
+      "sectors": [
+        "자동차"
+      ],
+      "directions": {
+        "자동차": "긍정"
+      },
+      "impact": "보통",
+      "novelty": "신규",
+      "stage": "발표",
+      "figures": [
+        {
+          "label": "한도",
+          "value": "1,000만원→1,200만원"
+        },
+        {
+          "label": "공제율",
+          "value": "17%"
         }
       ]
     },
@@ -201,36 +209,6 @@
     {
       "effective_date": "2027-01",
       "date_exact": false,
-      "policy_id": "정책브리핑-2026-09-17-5f82dc13",
-      "title": "2027년 예산, 결혼부터 출산까지 다양하게 지원해요",
-      "published_at": "2026-09-17",
-      "sectors": [
-        "2차전지",
-        "자동차",
-        "인터넷·플랫폼"
-      ],
-      "directions": {
-        "2차전지": "긍정",
-        "자동차": "긍정",
-        "인터넷·플랫폼": "긍정"
-      },
-      "impact": "보통",
-      "novelty": "확대",
-      "stage": "발표",
-      "figures": [
-        {
-          "label": "보조대수",
-          "value": "43만 대"
-        },
-        {
-          "label": "보조단가",
-          "value": "300만 원"
-        }
-      ]
-    },
-    {
-      "effective_date": "2027-01",
-      "date_exact": false,
       "policy_id": "금융위원회-2026-10-23-f753044a",
       "title": "금융회사 부동산 대출 규제 강화, 렌탈 쉬워져요",
       "published_at": "2026-10-23",
@@ -251,6 +229,28 @@
         {
           "label": "합산한도",
           "value": "50%"
+        }
+      ]
+    },
+    {
+      "effective_date": "2027-01-01",
+      "date_exact": true,
+      "policy_id": "국토교통부-2026-11-17-a56b2a65",
+      "title": "리모델링 동의율이 75%에서 70%로 낮아져요",
+      "published_at": "2026-11-17",
+      "sectors": [
+        "건설"
+      ],
+      "directions": {
+        "건설": "긍정"
+      },
+      "impact": "보통",
+      "novelty": "확대",
+      "stage": "의결·통과",
+      "figures": [
+        {
+          "label": "동의율",
+          "value": "75%→70%"
         }
       ]
     },
